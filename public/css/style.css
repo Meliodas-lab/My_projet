@@ -1,0 +1,268 @@
+:root {
+    --accent: #6f3bff;
+    --accent-strong: #5a34e9;
+    --page-bg: #eef3ff;
+    --panel-bg: #f8f9ff;
+    --input-bg: #f9fbff;
+    --input-border: #dbe1ff;
+    --text-dark: #111827;
+    --text-muted: #6b7280;
+}
+
+html,
+body {
+    min-height: 100%;
+    margin: 0;
+    background: var(--page-bg);
+    font-family: 'Inter', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+}
+
+.login-page,
+.inscription-page {
+    display: flex;
+    min-height: 100vh;
+    overflow: hidden;
+}
+
+.login-panel,
+.inscription-panel {
+    flex: 1 1 420px;
+    min-width: 380px;
+    padding: 60px 48px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    color: #ffffff;
+    background: linear-gradient(180deg, #324eff 0%, #2b3eed 45%, #132a95 100%);
+    position: relative;
+    overflow: hidden;
+}
+
+.login-panel::before,
+.inscription-panel::before {
+    content: '';
+    position: absolute;
+    width: 260px;
+    height: 260px;
+    border-radius: 50%;
+    background: rgba(255,255,255,0.18);
+    right: -70px;
+    top: 40%;
+    filter: blur(18px);
+}
+
+.login-panel::after,
+.inscription-panel::after {
+    content: '';
+    position: absolute;
+    width: 160px;
+    height: 160px;
+    border-radius: 50%;
+    background: rgba(255,255,255,0.08);
+    right: 40px;
+    top: 70%;
+}
+
+.brand-group {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    margin-bottom: 40px;
+}
+
+.brand-icon {
+    width: 56px;
+    height: 56px;
+    border-radius: 18px;
+    background: rgba(255,255,255,0.16);
+    display: grid;
+    place-items: center;
+    font-size: 26px;
+    font-weight: 700;
+    color: #ffffff;
+}
+
+.brand-name {
+    font-size: 1.1rem;
+    font-weight: 700;
+}
+
+.brand-tag {
+    margin-top: 10px;
+    color: rgba(255,255,255,0.8);
+    line-height: 1.6;
+}
+
+.login-copy h1,
+.signup-copy h1,
+.inscription-copy h1 {
+    font-size: clamp(2.2rem, 2.7vw, 3.4rem);
+    line-height: 1.05;
+    margin-bottom: 20px;
+}
+
+.login-copy p,
+.signup-copy p,
+.inscription-copy p {
+    max-width: 520px;
+    line-height: 1.75;
+    color: rgba(255,255,255,0.84);
+    margin-bottom: 35px;
+}
+
+.feature-chip {
+    position: relative;
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    padding: 18px 22px;
+    border-radius: 22px;
+    background: rgba(255,255,255,0.12);
+    border: 1px solid rgba(255,255,255,0.16);
+    margin-top: 32px;
+    max-width: 440px;
+}
+
+.feature-chip strong {
+    font-size: 0.95rem;
+}
+
+.feature-chip span {
+    display: block;
+    color: rgba(255,255,255,0.78);
+    font-size: 0.92rem;
+}
+
+.form-panel {
+    flex: 1 1 420px;
+    min-width: 380px;
+    padding: 60px 48px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: var(--panel-bg);
+}
+
+.panel-card,
+.inscription-card {
+    width: 100%;
+    max-width: 560px;
+    border-radius: 28px;
+    background: #ffffff;
+    box-shadow: 0 24px 80px rgba(15, 23, 42, 0.12);
+}
+
+.panel-card-body,
+.card-body {
+    padding: 44px;
+}
+
+.form-title,
+.card-title {
+    color: var(--text-dark);
+    font-size: 2rem;
+    font-weight: 700;
+}
+
+.form-label {
+    font-weight: 600;
+    color: #111827;
+}
+
+.form-control {
+    background: var(--input-bg);
+    border: 1px solid var(--input-border);
+    border-radius: 18px;
+    padding: 18px 20px;
+    transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.form-control:focus {
+    border-color: rgba(111,59,255,0.6);
+    box-shadow: 0 0 0 8px rgba(111,59,255,0.08);
+}
+
+.input-group .form-control {
+    border-right: none;
+    border-top-right-radius: 0;
+    border-bottom-right-radius: 0;
+}
+
+.input-group .btn {
+    border-top-left-radius: 0;
+    border-bottom-left-radius: 0;
+    border: 1px solid var(--input-border);
+    border-left: none;
+    background: #ffffff;
+    color: #6b7280;
+}
+
+.btn-primary {
+    background: linear-gradient(180deg, #7355ff 0%, #5c3df0 100%);
+    border: none;
+    border-radius: 18px;
+    padding: 16px 22px;
+    font-weight: 700;
+    box-shadow: 0 16px 36px rgba(111,59,255,0.18);
+}
+
+.btn-primary:hover {
+    background: linear-gradient(180deg, #7c5cff 0%, #6747ff 100%);
+}
+
+.text-muted a,
+.text-muted a:hover {
+    color: var(--accent);
+}
+
+.feedback {
+    margin-top: 18px;
+}
+
+.text-muted {
+    color: var(--text-muted) !important;
+}
+
+@media (max-width: 1000px) {
+    .login-panel,
+    .form-panel,
+    .inscription-panel {
+        padding: 36px 28px;
+    }
+}
+
+@media (max-width: 768px) {
+    .login-page,
+    .inscription-page {
+        flex-direction: column;
+    }
+
+    .login-panel,
+    .form-panel,
+    .inscription-panel {
+        min-width: 100%;
+        padding: 28px 20px;
+    }
+
+    .panel-card,
+    .inscription-card {
+        border-radius: 24px;
+    }
+}
+
+.inscription-card .option-button.active {
+    background: #d1fae5;
+    border-color: #34d399;
+    color: #047857;
+    box-shadow: 0 0 0 6px rgba(16, 185, 129, 0.14), 0 0 0 18px rgba(16, 185, 129, 0.06);
+    animation: pulse-green 2.2s ease-in-out infinite;
+}
+
+@keyframes pulse-green {
+    0%, 100% {
+        box-shadow: 0 0 0 6px rgba(16, 185, 129, 0.14), 0 0 0 18px rgba(16, 185, 129, 0.06);
+    }
+    50% {
+        box-shadow: 0 0 0 10px rgba(16, 185, 129, 0.16), 0 0 0 24px rgba(16, 185, 129, 0.04);
+    }
+}
